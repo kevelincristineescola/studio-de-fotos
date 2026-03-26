@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumina Studio | Fotografia</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">LUMINA</div>
+    <ul class="nav-links">
+      <li><a href="#home">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <button class="btn-agendar">Agendar Sessão</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Capturamos <span class="highlight">momentos eternos</span></h1>
+      <p>Studio de fotografia profissional em São Paulo. Luz, emoção e arte em cada clique.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Ver Portfólio</button>
+        <button class="btn-secondary">Agendar Sessão</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1519741497674-611027288377?w=800" alt="Studio de fotos">
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <h2>Sobre o Lumina Studio</h2>
+      <div class="sobre-content">
+        <div class="sobre-text">
+          <p>Somos um estúdio de fotografia apaixonado por contar histórias através da luz e da emoção.</p>
+          <p>Com mais de 8 anos de experiência, transformamos momentos simples em obras de arte atemporais.</p>
+          <div class="stats">
+            <div><strong>350+</strong><span>Sessões realizadas</span></div>
+            <div><strong>98%</strong><span>Clientes satisfeitos</span></div>
+            <div><strong>12</strong><span>Prêmios nacionais</span></div>
+          </div>
+        </div>
+        <div class="sobre-image">
+          <img src="https://images.unsplash.com/photo-1554048612-29b6a083c1d4?w=600" alt="Estúdio">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2>Nosso Portfólio</h2>
+      <div class="portfolio-grid" id="portfolio-grid">
+        <!-- Imagens serão adicionadas via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="servicos">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="servicos-grid">
+        <div class="servico-card">
+          <h3>Ensaios Fotográficos</h3>
+          <p>Ensaios individuais, casais, família e gestantes.</p>
+          <span class="preco">A partir de R$ 890</span>
+        </div>
+        <div class="servico-card">
+          <h3>Fotografia de Casamento</h3>
+          <p>Cobertura completa do seu grande dia com equipe profissional.</p>
+          <span class="preco">A partir de R$ 4.500</span>
+        </div>
+        <div class="servico-card">
+          <h3>Fotos Corporativas</h3>
+          <p>Book profissional, fotos para LinkedIn e campanhas empresariais.</p>
+          <span class="preco">A partir de R$ 1.290</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contato">
+    <div class="container">
+      <h2>Vamos criar algo incrível juntos?</h2>
+      <form class="form-contato">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea placeholder="Conte-nos sobre sua ideia..." rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Lumina Studio • Todos os direitos reservados</p>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
